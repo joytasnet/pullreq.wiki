@@ -1,0 +1,2 @@
+ローカルリポジトリ
+ ~/documents/githubpages/pullreq
